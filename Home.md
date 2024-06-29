@@ -21,3 +21,17 @@ This plugin is ideal for remote sensing professionals, GIS analysts, and researc
 2. Check Mark __'MAS Raster Processing'__ toolbar (by right click on toolbar).
 #### Fixed the Issues (if get errors like below): 
 [ModuleNotFoundError: No module named 'sklearn' #1](https://github.com/Mirjan-Ali-Sha/supervised_classifier/issues/1)
+
+#### **Solution:** @ModuleNotFoundError: No module named 'sklearn'
+
+1. For windows OS follow the below steps:
+
+- Search and open "OSGeo4W Shell".
+- Run the below command:
+- `pip install scikit-learn`
+- Restart the QGIS and mark on "Supervised Classifier" (under 'Installed Plugin') from "Manage and Install Plugins..."
+
+2. For Other OS follow the below steps:
+
+- Open Terminal and Run the below command:
+- `pip install scikit-learn`
