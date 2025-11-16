@@ -35,6 +35,24 @@ This plugin is ideal for remote sensing professionals, GIS analysts, and researc
 9. Optionally check "__Do you want to open output in QGIS Interface?__"
 10. Click the "__Classify__" button
 11. View label mappings dialog and export if needed
+---
+## 📹 Video Tutorials
+
+<div align="center">
+
+### Training New Model Mode
+<img src="https://github.com/Mirjan-Ali-Sha/supervised_classifier/blob/main/assets/Supervised_Classifier.gif" width="600" alt="Installation Tutorial"/>
+
+*Learn how to train the New Model Mode*
+
+---
+
+### Pre-trained Model Mode:
+<img src="https://github.com/Mirjan-Ali-Sha/supervised_classifier/blob/main/assets/Supervised_Classifier_pt_Model.gif" width="600" alt="Download Tutorial"/>
+
+*Discover how to use Pre-trained Model Mode*
+
+</div>
 
 **Pre-trained Model Mode:**
 1. Open the tool and check "__Do you want to use a pre-trained model?__"
