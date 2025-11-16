@@ -41,7 +41,7 @@ This plugin is ideal for remote sensing professionals, GIS analysts, and researc
 <div align="center">
 
 ### Training New Model Mode
-<img src="https://github.com/Mirjan-Ali-Sha/supervised_classifier/blob/main/assets/Supervised_Classifier.gif" width="600" alt="Installation Tutorial"/>
+<img src="https://github.com/Mirjan-Ali-Sha/supervised_classifier/blob/main/assets/Supervised_Classifier.gif" width="750" alt="Installation Tutorial"/>
 
 *Learn how to train the New Model Mode*
 ### Data Labels:
@@ -50,7 +50,7 @@ You can use one Label column (label) with different numbers (1,2,3,4) or with di
 ---
 
 ### Pre-trained Model Mode:
-<img src="https://github.com/Mirjan-Ali-Sha/supervised_classifier/blob/main/assets/Supervised_Classifier_pt_Model.gif" width="600" alt="Download Tutorial"/>
+<img src="https://github.com/Mirjan-Ali-Sha/supervised_classifier/blob/main/assets/Supervised_Classifier_pt_Model.gif" width="750" alt="Download Tutorial"/>
 
 *Discover how to use Pre-trained Model Mode*
 
