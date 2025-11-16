@@ -45,7 +45,7 @@ This plugin is ideal for remote sensing professionals, GIS analysts, and researc
 
 *Learn how to train the New Model Mode*
 ### Data Labels:
-You can use one Label column (label) with different numbers (1,2,3,4) or with different strings (Water, Forest, Settlement, FarmLand) or Multiple label columns (in this video, each column has 0 and 1 as values to identify its class). For more details, see the video below <i>(which also shows how to use a pre-trained model, no matter which classifier it has to be a .pkl file and supported by `scikit-learn`).</i>
+You can use one Label column (label) with different numbers (1,2,3,4) or with different strings (Water, Forest, Settlement, FarmLand) or Multiple label columns (in this video, each column has 0 and 1 as values to identify it's class). For more details, see the video below <i>(which also shows how to use a pre-trained model, no matter which classifier it has to be a .pkl file and supported by `scikit-learn`).</i>
 
 ---
 
